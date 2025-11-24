@@ -4,7 +4,7 @@ This repository contains all code used to analyze a Candida auris agrobacterium 
 ## Prerequisits
 The following programs packages are used in the analysis:
 - cutadapt
-- bwa
+- bwa-mem2
 - samtools
 - bedtools
 - deeptools
@@ -13,7 +13,7 @@ The following programs packages are used in the analysis:
 ## Directory organization
 The repository has the following directory structure:
 - ./fastq_files/     # this is where the raw fastq files (available from SRA) should be placed to reproduce the results reported in our manuscript
-- ./genome/          # contains the current (November 2025) fasta and gene annotation files for C. auris strain B11220 (NCBI RefSeq)
+- ./genome/          # contains the current (November 2025) fasta and gene annotation files for C. auris strain B11220 (NCBI RefSeq assembly GCF_003013715.1)
 - ./shell_scripts/   # contains four shell scripts that act as wrappers for the analysis
 - ./python_files/    # contains several custom python programs used during the analysis
 
